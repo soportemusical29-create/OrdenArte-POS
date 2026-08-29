@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
 
-from app.models.pos import Categoria, Producto
-from app.schemas.pos import CategoriaCreate, ProductoCreate, ProductoUpdate
+from app.models.catalogo import Categoria, Producto
+from app.schemas.catalogo import CategoriaCreate, ProductoCreate, ProductoUpdate
 
 
 def crear_categoria(db: Session, data: CategoriaCreate) -> Categoria:

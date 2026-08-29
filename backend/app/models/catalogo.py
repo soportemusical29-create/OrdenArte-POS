@@ -1,4 +1,4 @@
-from sqlalchemy import Boolean, Column, DateTime, Integer, Numeric, String, ForeignKey, func
+from sqlalchemy import Boolean, Column, DateTime, Integer, Numeric, String, ForeignKey, func, Text
 from sqlalchemy.orm import relationship
 
 from app.database.session import Base
@@ -30,6 +30,7 @@ class Producto(Base):
     creado_en = Column(DateTime, server_default=func.now())
 
     categoria = relationship("Categoria", back_populates="productos")
+    detalle_cheque = relationship("ChequeDetalle", back_populates="producto")
 
 
 class FormaPago(Base):
@@ -37,26 +38,4 @@ class FormaPago(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     nombre = Column(String(50), nullable=False, unique=True)
-    activo = Column(Boolean, default=True)
-
-
-class Mesa(Base):
-    __tablename__ = "mesas"
-
-    id = Column(Integer, primary_key=True, index=True)
-    nombre = Column(String(50), nullable=False)
-    capacidad = Column(Integer, default=4)
-    posicion_x = Column(Integer, default=0)
-    posicion_y = Column(Integer, default=0)
-    activo = Column(Boolean, default=True)
-
-
-class Usuario(Base):
-    __tablename__ = "usuarios"
-
-    id = Column(Integer, primary_key=True, index=True)
-    usuario = Column(String(50), unique=True, index=True, nullable=False)
-    nombre = Column(String(150), nullable=False)
-    password_hash = Column(String(255), nullable=False)
-    rol = Column(String(30), default="mesero")
     activo = Column(Boolean, default=True)

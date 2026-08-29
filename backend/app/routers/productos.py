@@ -5,7 +5,7 @@ from sqlalchemy.orm import Session
 
 from app.crud import productos as crud
 from app.database.session import get_db
-from app.schemas.pos import (
+from app.schemas.catalogo import (
     CategoriaCreate,
     CategoriaOut,
     ProductoCreate,

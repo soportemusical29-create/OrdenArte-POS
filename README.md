@@ -89,19 +89,39 @@ Docs interactivas (Swagger): `http://127.0.0.1:8000/docs`
 
 ## Modelo de datos (tablas)
 
-- `categorias`
-- `productos`
-- `formas_pago`
-- `mesas`
-- `usuarios`
+- `categorias`, `productos`, `formas_pago`
+- `mesas`, `cheques`, `cheques_detalle`, `cheques_pagos`
+- `comandas`, `comandas_detalle`
+- `almacenes`, `insumos`, `stock_insumos`, `movimientos_inventario`
+- `clientes`, `reservaciones`
+- `usuarios`, `turnos`
+- `facturas`, `facturas_detalle`
 
-## Próximos módulos (hoja de ruta)
+## Módulos implementados
 
 - [x] Catálogo de productos y categorías
-- [ ] Mapa de mesas
-- [ ] Módulo de venta / POS
-- [ ] Comandanero (impresión a cocina)
-- [ ] Inventarios / almacén
-- [ ] Administración y reportes
-- [ ] Reservaciones
-- [ ] Facturación CFDI (México)
+- [x] Mapa de mesas
+- [x] Módulo de venta / POS (cheques, ticket y cobro)
+- [x] Comandanero (comandas a cocina/bar)
+- [x] Inventarios / almacén (insumos, stock, movimientos)
+- [x] Administración y reportes (ventas, turnos)
+- [x] Reservaciones (clientes y reservas de mesa)
+- [x] Facturación CFDI (generación base / borrador)
+
+## Endpoints API (principales)
+
+- `GET/POST /api/cheques`, `POST /api/cheques/{id}/agregar`, `POST /api/cheques/{id}/cerrar`
+- `GET/POST /api/comandas`, `POST /api/comandas/{id}/estado`
+- `GET/POST /api/insumos`, `/api/almacenes`, `/api/inventario/movimientos`
+- `GET/POST /api/reservaciones`, `/api/clientes`
+- `GET/POST /api/facturas`
+- `GET /api/reportes/ventas`, `POST /api/turnos`
+- `POST /api/login`, `GET/POST /api/usuarios`
+
+## Pendiente (futuro)
+
+- Timbrado real CFDI (integración con PAC del SAT)
+- Impresión de comandas en impresora térmica
+- Menú electrónico / pedidos online
+- Autenticación con JWT persistente
+
