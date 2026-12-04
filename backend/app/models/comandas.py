@@ -9,7 +9,7 @@ class Comanda(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     folio = Column(String(30), nullable=False, unique=True)
-    cheque_id = Column(Integer, ForeignKey("cheques.id"), nullable=True)
+    orden_id = Column("cheque_id", Integer, ForeignKey("cheques.id"), nullable=True)
     mesa_id = Column(Integer, ForeignKey("mesas.id"), nullable=True)
     destino = Column(String(50), default="cocina")  # cocina | bar | ...
     estado = Column(String(20), default="pendiente")  # pendiente | enviado | impreso
@@ -32,3 +32,4 @@ class ComandaDetalle(Base):
     creado_en = Column(DateTime, server_default=func.now())
 
     comanda = relationship("Comanda", back_populates="detalle")
+    producto = relationship("Producto")

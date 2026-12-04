@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { api } from '../api.js'
 
 export default function Inventario() {
   const [insumos, setInsumos] = useState([])
@@ -9,9 +10,9 @@ export default function Inventario() {
 
   const cargar = async () => {
     const [i, a, m] = await Promise.all([
-      fetch('/api/insumos').then((r) => r.json()),
-      fetch('/api/almacenes').then((r) => r.json()),
-      fetch('/api/inventario/movimientos').then((r) => r.json()),
+      fetch(api('/api/insumos')).then((r) => r.json()),
+      fetch(api('/api/almacenes')).then((r) => r.json()),
+      fetch(api('/api/inventario/movimientos')).then((r) => r.json()),
     ])
     setInsumos(i); setAlmacenes(a); setMovimientos(m)
   }
@@ -20,7 +21,7 @@ export default function Inventario() {
 
   const crearInsumo = async (e) => {
     e.preventDefault()
-    await fetch('/api/insumos', {
+    await fetch(api('/api/insumos'), {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ ...nuevo, costo: Number(nuevo.costo) || 0, stock_minimo: Number(nuevo.stock_minimo) || 0 }),
     })
@@ -30,7 +31,7 @@ export default function Inventario() {
 
   const registrarMov = async (e) => {
     e.preventDefault()
-    await fetch('/api/inventario/movimientos', {
+    await fetch(api('/api/inventario/movimientos'), {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ ...mov, cantidad: Number(mov.cantidad) || 0 }),
     })
@@ -42,7 +43,9 @@ export default function Inventario() {
 
   return (
     <div>
-      <h1>Inventario / Almacén</h1>
+      <div className="page-head">
+        <div><h1>📦 Inventario / Almacén</h1><p className="sub">Controla insumos, almacenes y movimientos de stock.</p></div>
+      </div>
       <div className="grid-2-inv">
         <div className="card">
           <h3>Nuevo insumo</h3>

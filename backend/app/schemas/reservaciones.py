@@ -32,6 +32,19 @@ class ReservacionBase(BaseModel):
 class ReservacionCreate(ReservacionBase):
     nombre: Optional[str] = None
     telefono: Optional[str] = None
+    email: Optional[str] = None
+
+
+class ReservacionUpdate(BaseModel):
+    cliente_id: Optional[int] = None
+    mesa_id: Optional[int] = None
+    personas: Optional[int] = None
+    fecha: Optional[datetime] = None
+    estado: Optional[str] = None
+    notas: Optional[str] = None
+    nombre: Optional[str] = None
+    telefono: Optional[str] = None
+    email: Optional[str] = None
 
 
 class ReservacionOut(ReservacionBase):

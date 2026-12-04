@@ -1,7 +1,28 @@
-# Dependencias
-node_modules/
-dist/
-.venv/
+# Secrets and local configuration
+backend/.env
+frontend/.env.local
+*.env
+
+# Python
+backend/.venv/
 __pycache__/
-*.pyc
-.env
+*.py[cod]
+
+# Node / build outputs
+frontend/node_modules/
+frontend/dist/
+electron/node_modules/
+electron/dist/
+
+# Local runtime files and databases
+*.log
+*.sqlite
+*.db
+backend/uploads/
+backend/actualizaciones/*.exe
+backend/actualizaciones/latest.json
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

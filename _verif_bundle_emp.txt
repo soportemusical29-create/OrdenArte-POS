@@ -1,0 +1,11 @@
+TAMANO_BYTES: 299397
+SLASH_CAJA: 3
+TURNOS_PURO: 9
+TURNO_PURO: 28
+== mojibake 'd' + ia (prohibido) ==
+  b'turnos / d\xc3\x83\xc2\xadas' = 0
+  b'turno / d\xc3\x83\xc2\xada' = 0
+  b'turno/d\xc3\x83\xc2\xada' = 0
+== acento FINAL 'd' + i(a) mal decodificado en printer ==
+  b'/ ciudad' = 0
+  b'd\xc3\xadmetro' = 0

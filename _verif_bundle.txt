@@ -1,0 +1,11 @@
+TAMANO_BYTES_BUNDLE: 299397
+== A) lectura 'caja' en el bundle ==
+  BYTES[slash-caja] TOTAL=3
+  BYTES[slash-caja-quote] TOTAL=3
+== B) 'turno(s) / d' + mojibake / proper ==
+  BYTES[turno-slash-d-MOJI] TOTAL=0
+  BYTES[turnos-slash-d-MOJI] TOTAL=0
+  BYTES[turno-d-MOJI] TOTAL=0
+== C) 'turno' sin 'd...' a secas (solo indicativo) ==
+  BYTES[palabra-turno] TOTAL=28
+  BYTES[palabra-turnos] TOTAL=9

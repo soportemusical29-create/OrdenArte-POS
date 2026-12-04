@@ -4,8 +4,8 @@ from app.schemas.catalogo import (
 )
 from app.schemas.mesas import (
     MesaCreate, MesaOut,
-    ChequeCreate, ChequeOut,
-    ChequeCerrar, ChequeDetalleItem,
+    OrdenCreate, OrdenOut,
+    OrdenCerrar, OrdenDetalleItem,
 )
 from app.schemas.comandas import ComandaCreate, ComandaOut
 from app.schemas.inventario import (
@@ -19,7 +19,7 @@ from app.schemas.reservaciones import (
 )
 from app.schemas.admin import (
     UsuarioCreate, UsuarioOut, LoginRequest,
-    TurnoCreate, TurnoOpen,
+    TurnoCreate, TurnoOut,
 )
 from app.schemas.facturacion import FacturaCreate, FacturaOut
 
@@ -27,7 +27,7 @@ __all__ = [
     "CategoriaCreate", "CategoriaOut",
     "ProductoCreate", "ProductoOut", "ProductoUpdate",
     "MesaCreate", "MesaOut",
-    "ChequeCreate", "ChequeOut", "ChequeCerrar", "ChequeDetalleItem",
+    "OrdenCreate", "OrdenOut", "OrdenCerrar", "OrdenDetalleItem",
     "ComandaCreate", "ComandaOut",
     "AlmacenCreate", "AlmacenOut",
     "InsumoCreate", "InsumoOut",
@@ -35,6 +35,6 @@ __all__ = [
     "ClienteCreate", "ClienteOut",
     "ReservacionCreate", "ReservacionOut",
     "UsuarioCreate", "UsuarioOut", "LoginRequest",
-    "TurnoCreate", "TurnoOpen",
+    "TurnoCreate", "TurnoOut",
     "FacturaCreate", "FacturaOut",
 ]

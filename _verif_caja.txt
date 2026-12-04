@@ -1,0 +1,24 @@
+LONGITUD: 14073
+REAL mental check:
+  'turno / dia' (with accent? use repr): 'turno / día'
+  'turno/dia' : 'turno/día'
+  'turnos / dias': 'turnos / días'
+count 'turno / día' = 0
+count 'turno/día' = 0
+count 'turnos / días' = 0
+count 'turnos/días' = 0
+count 'turno / día con' = 0
+count '/día' = 0
+count '/días' = 0
+count 'día' = 0
+--- LíNEA 102 CRUDA (repr por análisis) ---
+102:         <div><h1>ðŸ’µ Caja</h1><p className="sub">Apertura de turno/dÃ­a con ingreso de dinero, salidas (egresos) y cierre con retiro del efectivo.</p></div>
+110:           <h3>ðŸ”“ Apertura de turno / dÃ­a</h3>
+111:           {errAbrir && <div className="alerta">{errAbrir}</div>}
+115:             <button type="submit">ðŸ’µ Abrir turno con {monto(Number(fondo) || 0)}</button>
+117:           <p className="mini" style={{ marginTop: '0.5rem' }}>Registra el dinero que entra a la caja al comenzar el turno.</p>
+118:           {historial.length === 0 && <p className="mini">Sin turnos registrados aÃºn.</p>}
+124:             <button className="danger" onClick={() => { setRetiro(''); setNotas(''); setModalCierre(true) }}>ðŸ”’ Cerrar turno / dÃ­a</button>
+137:       {/* --- Historial de turnos --- */}
+139:         <h3>ðŸ“œ Historial de turnos / dÃ­as</h3>
+195:             <h3>ðŸ”’ Cerrar turno / dÃ­a</h3>

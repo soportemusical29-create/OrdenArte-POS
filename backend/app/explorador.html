@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorador de BD · Soft Restaurant</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Segoe UI, Arial, sans-serif; background: #f4f6f9; color: #1f2937; }
+  header { background: #1f2937; color: #fff; padding: 12px 20px; display: flex; align-items: center; gap: 12px; }
+  header h1 { font-size: 17px; margin: 0; flex: 1; }
+  header span.rol { font-size: 12px; opacity: .8; }
+  .wrap { max-width: 1200px; margin: 18px auto; padding: 0 16px; }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+  input[type=text], input[type=password] { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; }
+  button { padding: 8px 14px; border: 0; border-radius: 6px; font-size: 14px; cursor: pointer; }
+  .btn-pri { background: #2563eb; color: #fff; }
+  .btn-sec { background: #e5e7eb; color: #1f2937; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  .tablas { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; border-radius: 20px;
+         padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .chip:hover { background: #dbeafe; }
+  .tabla-box { overflow: auto; max-height: 68vh; border: 1px solid #e5e7eb; border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border: 1px solid #e5e7eb; padding: 6px 9px; text-align: left; white-space: nowrap; }
+  th { background: #f9fafb; position: sticky; top: 0; }
+  tr:nth-child(even) { background: #fafbfc; }
+  .pager { display: flex; gap: 10px; align-items: center; margin-top: 10px; font-size: 13px; }
+  .err { background: #fef2f2; border: 1px solid #fecaca; color: #b91c1c; padding: 10px 12px;
+         border-radius: 8px; margin-bottom: 12px; font-size: 13px; }
+  .mini { color: #6b7280; font-size: 12px; }
+  .sel { background: #2563eb !important; border-color: #2563eb !important; color: #fff !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🛢️ Explorador de Base de Datos</h1>
+  <span class="rol" id="rolTag"></span>
+  <button class="btn-sec" onclick="salir()" id="btnSalir" style="display:none">Salir</button>
+</header>
+
+<div class="wrap">
+  <div id="err" class="err" style="display:none"></div>
+
+  <div class="card" id="cardLogin">
+    <h2 style="font-size:16px;margin-top:0">Inicia sesión con tu usuario del sistema</h2>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <input type="text" id="iusuario" placeholder="Usuario" autocomplete="username">
+      <input type="password" id="ipassword" placeholder="Contraseña" autocomplete="current-password">
+      <button class="btn-pri" onclick="login()" id="btnLogin">Entrar</button>
+    </div>
+    <p class="mini" style="margin-top:10px">Solo lectura: puedes ver las tablas y filas de la base de datos. No se permite modificar.</p>
+  </div>
+
+  <div id="contenido" style="display:none">
+    <div class="card">
+      <h2 style="font-size:16px;margin-top:0">Tablas</h2>
+      <div class="tablas" id="tablas"></div>
+      <p class="mini" id="lblTablas"></p>
+    </div>
+
+    <div class="card" id="cardTabla" style="display:none">
+      <h2 style="font-size:16px;margin-top:0">Datos <span id="nombreTabla" style="font-weight:600"></span></h2>
+      <div class="tabla-box"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+      <div class="pager">
+        <button class="btn-sec" onclick="paginar(-1)" id="btnPrev">← Anterior</button>
+        <span id="infoPager"></span>
+        <button class="btn-sec" onclick="paginar(1)" id="btnNext">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  let token = null;
+  let tablaSel = null;
+  let offset = 0;
+  const LIM = 200;
+
+  const err = document.getElementById('err');
+  function mostrarErr(msg) {
+    if (!msg) { err.style.display = 'none'; return; }
+    err.textContent = msg;
+    err.style.display = 'block';
+  }
+
+  function login() {
+    const u = document.getElementById('iusuario').value.trim();
+    const p = document.getElementById('ipassword').value;
+    if (!u || !p) { mostrarErr('Escribe usuario y contraseña.'); return; }
+    fetch('/api/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ usuario: u, password: p }),
+    })
+      .then(async (r) => {
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(d.detail || 'Credenciales inválidas');
+        return d;
+      })
+      .then((d) => {
+        token = d.token;
+        document.getElementById('cardLogin').style.display = 'none';
+        document.getElementById('contenido').style.display = 'block';
+        document.getElementById('btnSalir').style.display = 'inline-block';
+        document.getElementById('rolTag').textContent = `${d.nombre || d.usuario} · ${d.rol || ''}`;
+        mostrarErr('');
+        cargarTablas();
+      })
+      .catch((e) => mostrarErr(e.message));
+  }
+
+  function salir() {
+    token = null;
+    document.getElementById('cardLogin').style.display = 'block';
+    document.getElementById('contenido').style.display = 'none';
+    document.getElementById('btnSalir').style.display = 'none';
+    document.getElementById('rolTag').textContent = '';
+    document.getElementById('ipassword').value = '';
+  }
+
+  function apiJson(path) {
+    return fetch(path, {
+      headers: { Authorization: `Bearer ${token}` },
+    }).then(async (r) => {
+      const d = await r.json().catch(() => ({}));
+      if (r.status === 401) { salir(); throw new Error('Sesión terminada. Vuelve a entrar.'); }
+      if (!r.ok) throw new Error(d.detail || 'Error del servidor');
+      return d;
+    });
+  }
+
+  function cargarTablas() {
+    apiJson('/api/explorador/tablas')
+      .then((lista) => {
+        const caja = document.getElementById('tablas');
+        caja.innerHTML = '';
+        document.getElementById('lblTablas').textContent = `${lista.length} tablas`;
+        lista.forEach((t) => {
+          const chip = document.createElement('button');
+          chip.className = 'chip';
+          chip.textContent = t.tabla;
+          chip.title = `${t.filas} filas`;
+          chip.onclick = () => { tablaSel = t.tabla; pintarTablas(); ver(t.tabla); };
+          caja.appendChild(chip);
+        });
+      })
+      .catch((e) => mostrarErr(e.message));
+  }
+
+  function pintarTablas() {
+    document.querySelectorAll('#tablas .chip').forEach((c) => {
+      c.classList.toggle('sel', c.textContent === tablaSel);
+    });
+  }
+
+  function ver(tabla) {
+    tablaSel = tabla;
+    offset = 0;
+    pintarTablas();
+    cargarDatos(tabla);
+  }
+
+  function cargarDatos(tabla) {
+    apiJson(`/api/explorador/tabla/${encodeURIComponent(tabla)}?limit=${LIM}&offset=${offset}`)
+      .then((d) => {
+        document.getElementById('nombreTabla').textContent = d.tabla;
+        document.getElementById('cardTabla').style.display = 'block';
+        const thead = document.getElementById('thead');
+        thead.innerHTML = '<tr>' + d.columnas.map((c) => `<th>${esc(c)}</th>`).join('') + '</tr>';
+        const tbody = document.getElementById('tbody');
+        tbody.innerHTML = d.filas.map((f) =>
+          '<tr>' + f.map((v) => `<td>${fmt(v)}</td>`).join('') + '</tr>'
+        ).join('') || `<tr><td colspan="${d.columnas.length}" style="color:#9ca3af">Sin filas</td></tr>`;
+        const fin = Math.min(offset + LIM, d.total);
+        document.getElementById('infoPager').textContent =
+          `Mostrando ${d.total ? offset + 1 : 0}–${fin} de ${d.total}`;
+        document.getElementById('btnPrev').disabled = offset <= 0;
+        document.getElementById('btnNext').disabled = fin >= d.total;
+      })
+      .catch((e) => mostrarErr(e.message));
+  }
+
+  function paginar(dir) {
+    if (!tablaSel) return;
+    offset += dir * LIM;
+    if (offset < 0) offset = 0;
+    cargarDatos(tablaSel);
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function fmt(v) {
+    if (v === null || v === undefined) return '<span style="color:#9ca3af">NULL</span>';
+    const s = String(v);
+    return s.length > 80 ? esc(s.slice(0, 80)) + '…' : esc(s);
+  }
+
+  document.getElementById('ipassword').addEventListener('keydown', (e) => { if (e.key === 'Enter') login(); });
+  document.getElementById('iusuario').addEventListener('keydown', (e) => { if (e.key === 'Enter') login(); });
+</script>
+</body>
+</html>

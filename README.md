@@ -101,7 +101,7 @@ Docs interactivas (Swagger): `http://127.0.0.1:8000/docs`
 
 - [x] Catálogo de productos y categorías
 - [x] Mapa de mesas
-- [x] Módulo de venta / POS (cheques, ticket y cobro)
+- [x] Módulo de venta / POS (órdenes, ticket y cobro)
 - [x] Comandanero (comandas a cocina/bar)
 - [x] Inventarios / almacén (insumos, stock, movimientos)
 - [x] Administración y reportes (ventas, turnos)
@@ -110,7 +110,7 @@ Docs interactivas (Swagger): `http://127.0.0.1:8000/docs`
 
 ## Endpoints API (principales)
 
-- `GET/POST /api/cheques`, `POST /api/cheques/{id}/agregar`, `POST /api/cheques/{id}/cerrar`
+- `GET/POST /api/ordenes`, `POST /api/ordenes/{id}/agregar`, `POST /api/ordenes/{id}/cerrar`
 - `GET/POST /api/comandas`, `POST /api/comandas/{id}/estado`
 - `GET/POST /api/insumos`, `/api/almacenes`, `/api/inventario/movimientos`
 - `GET/POST /api/reservaciones`, `/api/clientes`

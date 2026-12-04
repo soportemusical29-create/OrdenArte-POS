@@ -1,0 +1,83 @@
+=====================================================================
+  LEEME — CONEXIÓN A LA BASE DE DATOS (TODOS LOS EQUIPOS)
+  Proyecto: OrdenArte (Sistema de Restaurante / Punto de Venta)
+  Generado: para uso interno de soporte
+=====================================================================
+
+---------------------------------------------------------------------
+1) DATOS DEL SERVIDOR DE BASE DE DATOS (SQL Server Express)
+---------------------------------------------------------------------
+  Servidor  : localhost\SQLEXPRESS
+  Base datos: SOFT_RESTAURANT_POS
+
+  Autenticación: SQL Server (modo mixto)   <- IMPORTANTE
+
+  Usuario SQL : OrdenArte
+  Contraseña  : MelonA19.
+  Rol (en BD) : db_owner
+
+  BD con datos reales (21 tablas): cheques, cheques_detalle,
+    cheques_pagos, comandas, comandas_detalle, facturas,
+    facturas_detalle, turnos, usuarios, mesas, zonas, productos,
+    categorias, formas_pago, clientes, reservaciones, gastos,
+    insumos, stock_insumos, almacenes, movimientos_inventario,
+    configuracion
+
+---------------------------------------------------------------------
+2) CÓMO CONECTAR DESDE SQL SERVER MANAGEMENT STUDIO (SSMS)
+---------------------------------------------------------------------
+  a) Abrir SSMS -> botón "Conectar"
+  b) Tipo servidor : Motor de base de datos
+  c) Nombre servidor: localhost\SQLEXPRESS
+  d) Autenticación : "Autenticación de SQL Server"
+  e) Inicio de sesión: OrdenArte
+  f) Contraseña    : MelonA19.
+  g) [v] Recordar contraseña (opcional)
+  h) Clic en "Conectar"
+
+  BD visible a la izquierda: SOFT_RESTAURANT_POS
+
+---------------------------------------------------------------------
+3) CÓMO CONECTAR DESDE OTRA APP / BACKEND / PYTHON
+---------------------------------------------------------------------
+  Cadena (pyodbc / SQLAlchemy):
+
+  mssql+pyodbc://OrdenArte:MelonA19.@localhost\SQLEXPRESS/SOFT_RESTAURANT_POS?driver=ODBC+Driver+11+for+SQL+Server
+
+  En PYTHON (FastAPI/uvicorn usa exactamente esta):
+    DATABASE_URL=mssql+pyodbc://OrdenArte:MelonA19.@localhost\SQLEXPRESS/SOFT_RESTAURANT_POS?driver=ODBC+Driver+11+for+SQL+Server
+
+  En una app .NET / C# (connection string):
+    Server=localhost\SQLEXPRESS;Database=SOFT_RESTAURANT_POS;User Id=OrdenArte;Password=MelonA19.;TrustServerCertificate=True;
+
+---------------------------------------------------------------------
+4) ACCESO DESDE OTROS EQUIPOS DE LA MISMA RED (importante)
+---------------------------------------------------------------------
+  El login OrdenArte es un LOGIN DE SQL SERVER (no de Windows),
+  así que funciona desde cualquier equipo que llegue al servidor.
+
+  Si vas a conectarte desde OTRA computadora a esta base:
+    - Servidor : \\192.168.1.200\SQLEXPRESS   (IP fija de esta PC)
+    - Usuario  : OrdenArte
+    - Contraseña: MelonA19.
+    - Antes: la PC que tiene SQL Express debe estar encendida
+      y con el cable de red conectado.
+
+  - La app de escritorio usa la IP http://192.168.1.200:8000
+    para hablar con el backend de ESTA PC (no conecta directo a la BD).
+
+  - La BD "con usuario y contraseña" va oculta a propósito en el
+    instalador: los demás equipos solo abren la app y usan el
+    servidor central. No editan ni crean bases en cada máquina.
+
+---------------------------------------------------------------------
+5) NOTA FINAL
+---------------------------------------------------------------------
+  - No cambies la contraseña del login OrdenArte sin actualizar
+    también el archivo backend\.env de esta PC (línea DATABASE_URL).
+  - Si SQL Server pide "modo mixto", ya está habilitado en esta
+    instalación (autenticación SQL + Windows).
+
+  Soporte: guarda este archivo junto al instalador
+           "OrdenArte Setup 1.0.0.exe"
+=====================================================================

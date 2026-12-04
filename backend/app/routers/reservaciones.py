@@ -8,6 +8,7 @@ from app.database.session import get_db
 from app.schemas.reservaciones import (
     ClienteCreate, ClienteOut,
     ReservacionCreate, ReservacionOut,
+    ReservacionUpdate,
 )
 
 router = APIRouter(prefix="/api", tags=["reservaciones"])
@@ -39,3 +40,17 @@ def cambiar_estado(reservacion_id: int, estado: str, db: Session = Depends(get_d
     if obj is None:
         raise HTTPException(status_code=404, detail="Reservación no encontrada")
     return obj
+
+
+@router.put("/reservaciones/{reservacion_id}", response_model=ReservacionOut)
+def actualizar_reservacion(reservacion_id: int, data: ReservacionUpdate, db: Session = Depends(get_db)):
+    obj = crud.actualizar_reservacion(db, reservacion_id, data)
+    if obj is None:
+        raise HTTPException(status_code=404, detail="Reservación no encontrada")
+    return obj
+
+
+@router.delete("/reservaciones/{reservacion_id}", status_code=status.HTTP_204_NO_CONTENT)
+def eliminar_reservacion(reservacion_id: int, db: Session = Depends(get_db)):
+    if not crud.eliminar_reservacion(db, reservacion_id):
+        raise HTTPException(status_code=404, detail="Reservación no encontrada")

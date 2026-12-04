@@ -1,0 +1,57 @@
+{
+  "name": "ordenarte-desktop",
+  "version": "1.0.0",
+  "description": "OrdenArte — Sistema de punto de venta para restaurante",
+  "main": "main.js",
+  "author": "OrdenArte",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.ordenarte.pos",
+    "productName": "OrdenArte",
+    "files": [
+      "main.js",
+      "preload.js",
+      "imprimir_raw.ps1",
+      "assets/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "../frontend/dist",
+        "to": "frontend"
+      },
+      {
+        "from": "../frontend/.env.local",
+        "to": "frontend/.env"
+      }
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "signAndEditExecutable": false,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "OrdenArte"
+    }
+  },
+  "allowScripts": {
+    "electron@31.7.7": true
+  }
+}

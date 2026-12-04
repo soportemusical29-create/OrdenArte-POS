@@ -8,6 +8,7 @@ from app.database.session import get_db
 from app.schemas.catalogo import (
     CategoriaCreate,
     CategoriaOut,
+    CategoriaUpdate,
     ProductoCreate,
     ProductoOut,
     ProductoUpdate,
@@ -25,6 +26,14 @@ def listar_categorias(db: Session = Depends(get_db)):
 @router.post("/categorias", response_model=CategoriaOut, status_code=status.HTTP_201_CREATED)
 def crear_categoria(data: CategoriaCreate, db: Session = Depends(get_db)):
     return crud.crear_categoria(db, data)
+
+
+@router.put("/categorias/{categoria_id}", response_model=CategoriaOut)
+def actualizar_categoria(categoria_id: int, data: CategoriaUpdate, db: Session = Depends(get_db)):
+    obj = crud.actualizar_categoria(db, categoria_id, data)
+    if obj is None:
+        raise HTTPException(status_code=404, detail="Categoría no encontrada")
+    return obj
 
 
 # --- Productos ---

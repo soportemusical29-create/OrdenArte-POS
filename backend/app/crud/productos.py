@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
 
 from app.models.catalogo import Categoria, Producto
-from app.schemas.catalogo import CategoriaCreate, ProductoCreate, ProductoUpdate
+from app.schemas.catalogo import CategoriaCreate, CategoriaUpdate, ProductoCreate, ProductoUpdate
 
 
 def crear_categoria(db: Session, data: CategoriaCreate) -> Categoria:
@@ -17,6 +17,17 @@ def listar_categorias(db: Session, incluir_inactivas: bool = False):
     if not incluir_inactivas:
         q = q.filter(Categoria.activo == True)  # noqa: E712
     return q.order_by(Categoria.nombre).all()
+
+
+def actualizar_categoria(db: Session, categoria_id: int, data: CategoriaUpdate) -> Categoria | None:
+    obj = db.query(Categoria).filter(Categoria.id == categoria_id).first()
+    if obj is None:
+        return None
+    for key, value in data.model_dump(exclude_unset=True).items():
+        setattr(obj, key, value)
+    db.commit()
+    db.refresh(obj)
+    return obj
 
 
 def crear_producto(db: Session, data: ProductoCreate) -> Producto:
@@ -42,7 +53,7 @@ def actualizar_producto(db: Session, producto_id: int, data: ProductoUpdate) -> 
     obj = obtener_producto(db, producto_id)
     if obj is None:
         return None
-    for key, value in data.model_dump().items():
+    for key, value in data.model_dump(exclude_unset=True).items():
         setattr(obj, key, value)
     db.commit()
     db.refresh(obj)

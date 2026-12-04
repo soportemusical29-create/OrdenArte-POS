@@ -12,19 +12,18 @@ class ComandaDetalleItem(BaseModel):
 
 
 class ComandaCreate(BaseModel):
-    cheque_id: Optional[int] = None
+    orden_id: Optional[int] = None
     mesa_id: Optional[int] = None
     destino: str = "cocina"
     items: List[ComandaDetalleItem]
 
 
-class ComandaOut(BaseModel):
+class ProductoResumen(BaseModel):
     model_config = ConfigDict(from_attributes=True)
     id: int
-    folio: str
-    destino: str
-    estado: str
-    creado_en: datetime
+    nombre: str
+    imagen: Optional[str] = None
+    precio: Decimal
 
 
 class ComandaDetalleOut(BaseModel):
@@ -33,3 +32,19 @@ class ComandaDetalleOut(BaseModel):
     producto_id: int
     cantidad: Decimal
     observacion: Optional[str]
+    producto: Optional[ProductoResumen] = None
+
+
+class ComandaOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    folio: str
+    destino: str
+    estado: str
+    mesa_id: Optional[int] = None
+    mesa_nombre: Optional[str] = None
+    creado_en: datetime
+    detalle: Optional[List[ComandaDetalleOut]] = []
+
+
+ComandaOut.model_rebuild()
