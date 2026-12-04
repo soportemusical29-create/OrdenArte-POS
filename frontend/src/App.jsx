@@ -79,6 +79,27 @@ function Sidebar({ onBuscarActualizacion, comprobandoActualizacion }) {
   )
 }
 
+function ModalActualizacion({ actualizacion, setActualizacion }) {
+  if (!actualizacion?.disponible) return null
+
+  return (
+    <div className="modal-overlay" onClick={() => setActualizacion(null)}>
+      <div className="modal" onClick={(e) => e.stopPropagation()}>
+        <h3>🔄 Actualización disponible</h3>
+        <p>Hay una nueva versión de OrdenArte: <strong>v{actualizacion.version}</strong>.</p>
+        {actualizacion.notas && <p className="mini">{actualizacion.notas}</p>}
+        <div className="modal-acciones">
+          <button className="secondary" onClick={() => setActualizacion(null)}>Más tarde</button>
+          <button onClick={async () => {
+            const r = await window.ordenarteUpdates.install(actualizacion.url)
+            if (!r?.ok) window.alert(r?.mensaje || 'No se pudo instalar la actualización.')
+          }}>Sí, actualizar</button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 function Shell() {
   const { sesion } = useAuth()
   const [sidebarOculto, setSidebarOculto] = useState(() => localStorage.getItem('sidebar_oculto') === '1')
@@ -103,10 +124,13 @@ function Shell() {
 
   if (!sesion) {
     // El portal del cliente es público; el resto (incluido /caja) exige login.
-    return <Routes>
-      <Route path="/factura" element={<FacturaPublica />} />
-      <Route path="*" element={<Login />} />
-    </Routes>
+    return <>
+      <Routes>
+        <Route path="/factura" element={<FacturaPublica />} />
+        <Route path="*" element={<Login />} />
+      </Routes>
+      <ModalActualizacion actualizacion={actualizacion} setActualizacion={setActualizacion} />
+    </>
   }
 
   const toggleSidebar = () => {
@@ -143,22 +167,7 @@ function Shell() {
           <Route path="*" element={<Inicio />} />
         <Route path="/caja" element={<Caja />} /></Routes>
       </main>
-      {actualizacion?.disponible && (
-        <div className="modal-overlay" onClick={() => setActualizacion(null)}>
-          <div className="modal" onClick={(e) => e.stopPropagation()}>
-            <h3>🔄 Actualización disponible</h3>
-            <p>Hay una nueva versión de OrdenArte: <strong>v{actualizacion.version}</strong>.</p>
-            {actualizacion.notas && <p className="mini">{actualizacion.notas}</p>}
-            <div className="modal-acciones">
-              <button className="secondary" onClick={() => setActualizacion(null)}>Más tarde</button>
-              <button onClick={async () => {
-                const r = await window.ordenarteUpdates.install(actualizacion.url)
-                if (!r?.ok) window.alert(r?.mensaje || 'No se pudo instalar la actualización.')
-              }}>Sí, actualizar</button>
-            </div>
-          </div>
-        </div>
-      )}
+      <ModalActualizacion actualizacion={actualizacion} setActualizacion={setActualizacion} />
     </div>
   )
 }
