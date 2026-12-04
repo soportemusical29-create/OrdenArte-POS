@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain } = require('electron')
+const { app, BrowserWindow, ipcMain, dialog } = require('electron')
 const path = require('path')
 const fs = require('fs')
 const os = require('os')
@@ -41,7 +41,9 @@ function versionMayor(a, b) {
   return false
 }
 
-ipcMain.handle('actualizaciones-comprobar', async (_event, manifestUrl) => {
+const URL_ACTUALIZACIONES = 'https://api.github.com/repos/soportemusical29-create/OrdenArte-POS/releases/latest'
+
+async function consultarActualizacion(manifestUrl = URL_ACTUALIZACIONES) {
   if (!manifestUrl) return { ok: false, configurado: false, mensaje: 'Servidor de actualizaciones no configurado.' }
   try {
     const respuesta = await fetch(String(manifestUrl), { signal: AbortSignal.timeout(8000) })
@@ -66,9 +68,39 @@ ipcMain.handle('actualizaciones-comprobar', async (_event, manifestUrl) => {
   } catch (e) {
     return { ok: false, configurado: true, mensaje: 'No se pudo consultar el servidor de actualizaciones.' }
   }
+}
+
+async function comprobarActualizacionAlIniciar() {
+  const resultado = await consultarActualizacion()
+  if (!resultado?.disponible || !resultado.url) return
+
+  const respuesta = await dialog.showMessageBox({
+    type: 'info',
+    title: 'Actualización disponible',
+    message: `Hay una nueva versión de OrdenArte: v${resultado.version}`,
+    detail: resultado.notas || '¿Deseas descargar e instalar esta actualización ahora?',
+    buttons: ['Sí, actualizar', 'Más tarde'],
+    defaultId: 0,
+    cancelId: 1,
+    noLink: true,
+  })
+
+  if (respuesta.response !== 0) return
+  const instalacion = await instalarActualizacion(resultado.url)
+  if (!instalacion.ok) {
+    await dialog.showMessageBox({
+      type: 'error',
+      title: 'No se pudo actualizar',
+      message: instalacion.mensaje || 'No se pudo instalar la actualización.',
+    })
+  }
+}
+
+ipcMain.handle('actualizaciones-comprobar', async (_event, manifestUrl) => {
+  return consultarActualizacion(manifestUrl)
 })
 
-ipcMain.handle('actualizaciones-instalar', async (_event, url) => {
+async function instalarActualizacion(url) {
   if (!url || !/^https?:\/\//i.test(String(url))) return { ok: false, mensaje: 'URL de actualización inválida.' }
   try {
     const respuesta = await fetch(String(url), { signal: AbortSignal.timeout(120000) })
@@ -82,6 +114,10 @@ ipcMain.handle('actualizaciones-instalar', async (_event, url) => {
   } catch (e) {
     return { ok: false, mensaje: `No se pudo instalar la actualización: ${e.message}` }
   }
+}
+
+ipcMain.handle('actualizaciones-instalar', async (_event, url) => {
+  return instalarActualizacion(url)
 })
 
 // El HTML impreso por Chromium llega como PDF a las impresoras térmicas y sale
@@ -139,6 +175,7 @@ function getIcon() {
 
 app.whenReady().then(() => {
   crearVentana()
+  setTimeout(() => comprobarActualizacionAlIniciar(), 1500)
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) crearVentana()
   })
