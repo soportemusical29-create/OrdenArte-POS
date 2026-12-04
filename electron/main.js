@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain, dialog } = require('electron')
+const { app, BrowserWindow, ipcMain, dialog, shell } = require('electron')
 const path = require('path')
 const fs = require('fs')
 const os = require('os')
@@ -107,8 +107,8 @@ async function instalarActualizacion(url) {
     if (!respuesta.ok) return { ok: false, mensaje: `No se pudo descargar el instalador (HTTP ${respuesta.status}).` }
     const archivo = path.join(os.tmpdir(), `OrdenArte-actualizacion-${Date.now()}.exe`)
     fs.writeFileSync(archivo, Buffer.from(await respuesta.arrayBuffer()))
-    const proceso = spawn(archivo, [], { detached: true, stdio: 'ignore', windowsHide: false })
-    proceso.unref()
+    const error = await shell.openPath(archivo)
+    if (error) return { ok: false, mensaje: `No se pudo abrir el instalador: ${error}` }
     setTimeout(() => app.quit(), 500)
     return { ok: true }
   } catch (e) {
