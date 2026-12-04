@@ -88,7 +88,9 @@ function Shell() {
   const buscarActualizacion = async (mostrarAviso = true) => {
     if (!window.ordenarteUpdates?.check) return
     setComprobandoActualizacion(true)
-    const resultado = await window.ordenarteUpdates.check(import.meta.env.VITE_UPDATE_MANIFEST_URL)
+    const manifestUrl = import.meta.env.VITE_UPDATE_MANIFEST_URL
+      || 'https://api.github.com/repos/soportemusical29-create/OrdenArte-POS/releases/latest'
+    const resultado = await window.ordenarteUpdates.check(manifestUrl)
     setComprobandoActualizacion(false)
     if (resultado?.disponible) setActualizacion(resultado)
     else if (mostrarAviso) window.alert(resultado?.mensaje || 'OrdenArte está actualizado.')

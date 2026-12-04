@@ -48,15 +48,20 @@ ipcMain.handle('actualizaciones-comprobar', async (_event, manifestUrl) => {
     if (respuesta.status === 404) return { ok: true, configurado: true, disponible: false, mensaje: 'No hay actualizaciones publicadas.' }
     if (!respuesta.ok) return { ok: false, configurado: true, mensaje: `Servidor respondió HTTP ${respuesta.status}.` }
     const manifest = await respuesta.json()
+    const github = Array.isArray(manifest.assets)
+      ? manifest.assets.find((x) => /\.exe$/i.test(x.name || ''))
+      : null
+    const version = manifest.version || manifest.tag_name
+    const url = manifest.url || github?.browser_download_url
     const actual = app.getVersion()
     return {
       ok: true,
       configurado: true,
-      disponible: versionMayor(manifest.version, actual),
+      disponible: versionMayor(version, actual),
       actual,
-      version: manifest.version,
+      version,
       notas: manifest.notas || manifest.notes || '',
-      url: manifest.url,
+      url,
     }
   } catch (e) {
     return { ok: false, configurado: true, mensaje: 'No se pudo consultar el servidor de actualizaciones.' }
