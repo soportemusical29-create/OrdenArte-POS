@@ -9,7 +9,9 @@ from app.schemas.inventario import (
     AlmacenCreate, AlmacenOut,
     InsumoCreate, InsumoOut,
     MovimientoCreate, MovimientoOut,
+    RecetaOut,
 )
+from app.models.inventario import RecetaIngrediente
 
 router = APIRouter(prefix="/api", tags=["inventario"])
 
@@ -42,3 +44,11 @@ def listar_movimientos(insumo_id: Optional[int] = None, db: Session = Depends(ge
 @router.post("/inventario/movimientos", response_model=MovimientoOut, status_code=status.HTTP_201_CREATED)
 def registrar_movimiento(data: MovimientoCreate, db: Session = Depends(get_db)):
     return crud.registrar_movimiento(db, data)
+
+
+@router.get("/recetas", response_model=List[RecetaOut])
+def listar_recetas(producto_id: Optional[int] = None, db: Session = Depends(get_db)):
+    q = db.query(RecetaIngrediente)
+    if producto_id:
+        q = q.filter(RecetaIngrediente.producto_id == producto_id)
+    return q.filter(RecetaIngrediente.activo == True).all()  # noqa: E712

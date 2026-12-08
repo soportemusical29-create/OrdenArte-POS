@@ -1,5 +1,10 @@
 from contextlib import asynccontextmanager
+from decimal import Decimal
+import difflib
+import json
 import os
+import re
+import unicodedata
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -9,7 +14,9 @@ from sqlalchemy import text
 
 from app.auth import rol_de_token, token_de_header, usuario_id_de_token
 from app.database.session import Base, engine, SessionLocal
-from app.models.admin import Usuario
+from app.models.admin import Usuario, Config
+from app.models.catalogo import Producto
+from app.models.inventario import Insumo, RecetaIngrediente
 from app.models.auditoria import Auditoria
 from app.routers import (
     productos, mesas, comandas, inventario,
@@ -48,6 +55,8 @@ _MIGRACIONES = [
     "IF COL_LENGTH('cheques','tiquete_folio') IS NULL ALTER TABLE cheques ADD tiquete_folio varchar(50) NULL",
     # Auditoría: toda nueva cancelación debe conservar el motivo.
     "IF COL_LENGTH('cheques','motivo_cancelacion') IS NULL ALTER TABLE cheques ADD motivo_cancelacion nvarchar(500) NULL",
+    "IF COL_LENGTH('cheques_detalle','inventario_descontado') IS NULL ALTER TABLE cheques_detalle ADD inventario_descontado bit NOT NULL DEFAULT 0",
+    "IF COL_LENGTH('cheques_detalle','inventario_reintegrado') IS NULL ALTER TABLE cheques_detalle ADD inventario_reintegrado bit NOT NULL DEFAULT 0",
     # Índices de facturación (sin ellos cada factura consultaba la tabla completa):
     "IF NOT EXISTS (SELECT 1 FROM sys.indexes WHERE name = 'ix_facturas_cheque_id') "
     "CREATE INDEX ix_facturas_cheque_id ON facturas (cheque_id)",
@@ -72,6 +81,8 @@ async def lifespan(app: FastAPI):
     with engine.begin() as conn:
         for sql in _MIGRACIONES:
             conn.execute(text(sql))
+    with SessionLocal() as db:
+        _importar_recetas_iniciales(db)
     yield
 
 
@@ -92,6 +103,12 @@ _PUBLICAS = {
 }
 
 _ROL_PERMISOS = {
+    "contadora": {
+        "GET": ("/api/ordenes", "/api/mesas", "/api/zonas", "/api/productos", "/api/categorias", "/api/formas-pago", "/api/comandas", "/api/turnos", "/api/gastos", "/api/configuracion", "/api/facturas", "/api/auditoria", "/api/insumos", "/api/almacenes", "/api/inventario"),
+        "POST": ("/api/ordenes/", "/api/comandas/", "/api/turnos", "/api/gastos", "/api/facturas", "/api/inventario"),
+        "PUT": ("/api/ordenes/", "/api/gastos/", "/api/inventario"),
+        "DELETE": ("/api/ordenes/", "/api/gastos/", "/api/inventario"),
+    },
     "cocina": {
         "GET": ("/api/comandas", "/api/productos", "/api/categorias", "/api/configuracion"),
         "POST": ("/api/comandas/",),
@@ -109,6 +126,104 @@ _ROL_PERMISOS = {
         "DELETE": ("/api/ordenes/", "/api/gastos/"),
     },
 }
+
+
+def _normalizar_nombre(valor: str) -> str:
+    texto = unicodedata.normalize("NFKD", str(valor or "")).encode("ascii", "ignore").decode().lower()
+    texto = re.sub(r"\([^)]*\)", " ", texto)
+    texto = re.sub(r"\b(por\s+kg|por\s+kilo|kg|kgs|gr)\b", " ", texto)
+    return re.sub(r"[^a-z0-9]+", " ", texto).strip()
+
+
+def _unidad_base(unidad: str) -> str:
+    u = _normalizar_nombre(unidad)
+    if u in ("g", "gr", "gramo", "gramos"):
+        return "kg"
+    if u in ("ml", "mililitro", "mililitros"):
+        return "l"
+    if u in ("lt", "lts", "litro", "litros"):
+        return "l"
+    if u in ("oz", "onza", "onzas"):
+        return "l"
+    return u or "pza"
+
+
+def _cantidad_base(cantidad, unidad: str):
+    valor = Decimal(str(cantidad or 0))
+    u = _normalizar_nombre(unidad)
+    if u in ("g", "gr", "gramo", "gramos"):
+        return valor / Decimal("1000")
+    if u in ("ml", "mililitro", "mililitros"):
+        return valor / Decimal("1000")
+    if u in ("oz", "onza", "onzas"):
+        return valor * Decimal("0.0295735")
+    return valor
+
+
+def _importar_recetas_iniciales(db):
+    """Carga la relación producto -> insumos sin tocar existencias."""
+    if db.query(Config).filter(Config.clave == "recetas_balboa_importadas").first():
+        return
+    ruta = os.path.join(os.path.dirname(__file__), "data", "recetas_balboa.json")
+    if not os.path.exists(ruta):
+        return
+    with open(ruta, "r", encoding="utf-8") as f:
+        filas = json.load(f)
+
+    productos = db.query(Producto).all()
+    por_nombre = {_normalizar_nombre(p.nombre): p for p in productos}
+    insumos = {_normalizar_nombre(i.nombre): i for i in db.query(Insumo).all()}
+    creadas = 0
+    for fila in filas:
+        receta_nombre = _normalizar_nombre(fila.get("producto"))
+        producto = por_nombre.get(receta_nombre)
+        if producto is None:
+            candidatos = [
+                (nombre, obj) for nombre, obj in por_nombre.items()
+                if nombre in receta_nombre or receta_nombre in nombre
+            ]
+            if len(candidatos) == 1:
+                producto = candidatos[0][1]
+            else:
+                similares = difflib.get_close_matches(
+                    receta_nombre, list(por_nombre), n=1, cutoff=0.9
+                )
+                producto = por_nombre.get(similares[0]) if similares else None
+        if producto is None:
+            continue
+
+        insumo_nombre = _normalizar_nombre(fila.get("insumo"))
+        insumo = insumos.get(insumo_nombre)
+        unidad = _unidad_base(fila.get("unidad"))
+        cantidad = _cantidad_base(fila.get("cantidad"), fila.get("unidad"))
+        if insumo is None:
+            insumo = Insumo(
+                codigo=f"REC-{len(insumos) + 1:04d}",
+                nombre=str(fila.get("insumo") or "").strip(),
+                unidad=unidad,
+                costo=0,
+                stock_minimo=0,
+                activo=True,
+            )
+            db.add(insumo)
+            db.flush()
+            insumos[insumo_nombre] = insumo
+
+        existe = db.query(RecetaIngrediente).filter(
+            RecetaIngrediente.producto_id == producto.id,
+            RecetaIngrediente.insumo_id == insumo.id,
+        ).first()
+        if existe is None:
+            db.add(RecetaIngrediente(
+                producto_id=producto.id,
+                insumo_id=insumo.id,
+                cantidad=cantidad,
+                unidad=unidad,
+                activo=True,
+            ))
+            creadas += 1
+    db.add(Config(clave="recetas_balboa_importadas", valor=str(creadas)))
+    db.commit()
 
 
 @app.middleware("http")
@@ -129,6 +244,11 @@ async def requerir_sesion(request, call_next):
                 content={"detail": "Se requiere token de sesión"},
             )
         rol = rol_de_token(token)
+        if ruta.startswith("/api/ordenes/") and ruta.endswith("/cancelar") and rol not in ("admin", "contadora"):
+            return JSONResponse(
+                status_code=403,
+                content={"detail": "Solo un administrador o contadora puede cancelar cuentas"},
+            )
         if ruta.startswith(_SOLO_ADMIN) and rol != "admin":
             return JSONResponse(
                 status_code=403,

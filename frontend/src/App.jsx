@@ -28,7 +28,7 @@ function Sidebar({ onBuscarActualizacion, comprobandoActualizacion }) {
     navigate('/login')
   }
 
-  const rolNombre = { admin: 'Administrador', cajero: 'Cajero', mesero: 'Mesero', cocina: 'Cocina' }
+  const rolNombre = { admin: 'Administrador', contadora: 'Contadora', cajero: 'Cajero', mesero: 'Mesero', cocina: 'Cocina' }
 
   return (
     <>

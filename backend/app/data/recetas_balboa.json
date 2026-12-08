@@ -1,0 +1,3495 @@
+[
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Cebolla",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Perejil",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Limon",
+    "cantidad": "15",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Sal de grano",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Consome de Pollo",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Pimienta",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "Crema Acida",
+    "cantidad": "9E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CREMA PAPA CASA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "ADEREZO MIEL MOSTAZA",
+    "insumo": "Miel",
+    "cantidad": "8E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "ADEREZO MIEL MOSTAZA",
+    "insumo": "Mostaza",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "ADEREZO MIEL MOSTAZA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Aceite",
+    "cantidad": "6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Ajo",
+    "cantidad": "9E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Morron",
+    "cantidad": "8E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "perejil",
+    "cantidad": "7E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Oregano",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Paprikra",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Sal de grano",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Pimienta",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "Cebolla",
+    "cantidad": "8E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "CHIMUCHIRRI",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Aceite",
+    "cantidad": "7E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Cebolla",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Chile Serrano",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Limon",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Vinagre",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Ajo",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Sal de grano",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Pimienta",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "Cilantro",
+    "cantidad": "35",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "SALSA CHILENA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Jitomate",
+    "cantidad": "9E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Chile Habanero",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Chile Serrano",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Ajo",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Cebolla",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Sal",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "Pimienta",
+    "cantidad": "2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "MARTAJADA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "DISCO PARA PIZZA",
+    "insumo": "Harina",
+    "cantidad": "6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "DISCO PARA PIZZA",
+    "insumo": "Levadura",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "DISCO PARA PIZZA",
+    "insumo": "Sal",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "SUB RECETAS",
+    "producto": "DISCO PARA PIZZA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ELOTE DULCE",
+    "insumo": "ELOTE DULCE (1 ELOTE)",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ELOTE DULCE",
+    "insumo": "Sal Grano",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ELOTE DULCE",
+    "insumo": "Mantequilla",
+    "cantidad": "2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ELOTE DULCE",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "VEGETALES A LA MANTEQUILLA",
+    "insumo": "Zanahoria",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "VEGETALES A LA MANTEQUILLA",
+    "insumo": "Calabaza",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "VEGETALES A LA MANTEQUILLA",
+    "insumo": "Brocoli",
+    "cantidad": "1.2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "VEGETALES A LA MANTEQUILLA",
+    "insumo": "Mantequilla",
+    "cantidad": "2E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "VEGETALES A LA MANTEQUILLA",
+    "insumo": "Consome de pollo",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "VEGETALES A LA MANTEQUILLA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ENSALADA",
+    "insumo": "Lechuga Orejona",
+    "cantidad": "7E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ENSALADA",
+    "insumo": "Zanahoria",
+    "cantidad": "25",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ENSALADA",
+    "insumo": "Col Morada",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ENSALADA",
+    "insumo": "Germen",
+    "cantidad": "6",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ENSALADA",
+    "insumo": "Aderezo Miel Mostaza",
+    "cantidad": "5",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "ENSALADA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Hojuela de Papa",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Mantequilla",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Agua",
+    "cantidad": "475",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Tocino",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Consome de pollo",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Queso Mozarella",
+    "cantidad": "1E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Pimienta",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "Crema Lyncont",
+    "cantidad": "1E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "PURE DE PAPA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "GUACAMOLE",
+    "insumo": "Aguacate",
+    "cantidad": "6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "GUACAMOLE",
+    "insumo": "Jitomate Saladet",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "GUACAMOLE",
+    "insumo": "Cebolla B.",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "GUACAMOLE",
+    "insumo": "Sal de Grano",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "GUACAMOLE",
+    "insumo": "Pimienta Molida",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "GUANICIONES",
+    "producto": "GUACAMOLE",
+    "insumo": "Cilantro",
+    "cantidad": "9E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "Cowboy",
+    "cantidad": "1E+3",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "Cebolla Cambray",
+    "cantidad": "3",
+    "unidad": "porcion"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "Chile Serrano",
+    "cantidad": "0.025000000000000001",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "Guarnicion",
+    "cantidad": "2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "Guacamole",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "COWBOY",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "Tomahawk",
+    "cantidad": "1E+3",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "Cebolla Cambray",
+    "cantidad": "3",
+    "unidad": "porcion"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "Chile Serrano",
+    "cantidad": "0.025000000000000001",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "Guarnicion",
+    "cantidad": "3",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "Guacamole",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "TOMAHAWK",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "RIB EYE 500 GR",
+    "insumo": "Rib Eye",
+    "cantidad": "5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "RIB EYE 500 GR",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "RIB EYE 500 GR",
+    "insumo": "Sal de Grano",
+    "cantidad": "0.03",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "RIB EYE 500 GR",
+    "insumo": "Guarnicion",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "RIB EYE 500 GR",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "VACIO 300 GR",
+    "insumo": "Vacio",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "VACIO 300 GR",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "VACIO 300 GR",
+    "insumo": "Sal de Grano",
+    "cantidad": "0.03",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "VACIO 300 GR",
+    "insumo": "Guarnicion",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "VACIO 300 GR",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "NEW YORK 300 GR",
+    "insumo": "New York",
+    "cantidad": "3E+2",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "NEW YORK 300 GR",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "NEW YORK 300 GR",
+    "insumo": "Sal de Grano",
+    "cantidad": "0.03",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "NEW YORK 300 GR",
+    "insumo": "Guarnicion",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "NEW YORK 300 GR",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "ARRACHERA 300GR",
+    "insumo": "Arrachera",
+    "cantidad": "3E+2",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "ARRACHERA 300GR",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "ARRACHERA 300GR",
+    "insumo": "Sal de Grano",
+    "cantidad": "0.03",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CORTES A LA PARRILA",
+    "producto": "ARRACHERA 300GR",
+    "insumo": "Guarnicion",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Salmon",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Cebolla",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Calabaza",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Morron Mixto",
+    "cantidad": "1.2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Mantequilla",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Alcaparras",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Tequila",
+    "cantidad": "0.033813999999999997",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "SALMON",
+    "insumo": "Ajo",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "PICHANA CHOICE",
+    "insumo": "Pichana Alto Choice",
+    "cantidad": "3E+2",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "PICHANA CHOICE",
+    "insumo": "Romero",
+    "cantidad": "0.2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "PICHANA CHOICE",
+    "insumo": "Sal de Grano",
+    "cantidad": "0.03",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "CALIDAD ALTO CHOICE",
+    "producto": "PICHANA CHOICE",
+    "insumo": "Guarnicion",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "Vacio",
+    "cantidad": "4E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "Pichna",
+    "cantidad": "4E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "Rib Eye",
+    "cantidad": "4E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "Chistorra",
+    "cantidad": "4E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "Guarniciones",
+    "cantidad": "4",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "Jarras",
+    "cantidad": "2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA PREMIUM",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "Arrachera",
+    "cantidad": "5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "Top Sirloin",
+    "cantidad": "5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "Rib Eye",
+    "cantidad": "5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "New York",
+    "cantidad": "5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "Chorizo",
+    "cantidad": "5E+2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "Guarniciones",
+    "cantidad": "2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA BALBOA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "Arrachera",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "Top Sirloin",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "Rib Eye",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "New York",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "Chorizo",
+    "cantidad": "3E+2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "Guarniciones",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA SONORA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA TAQUERA",
+    "insumo": "Arrachera",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA TAQUERA",
+    "insumo": "Chistorra",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA TAQUERA",
+    "insumo": "Queso Fundido",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PARRILLADAS",
+    "producto": "PARRILLADA TAQUERA",
+    "insumo": "Frijoles",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "TUETANOS",
+    "insumo": "Tuetanos al Grill",
+    "cantidad": "3",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "TUETANOS",
+    "insumo": "Cebolla",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "TUETANOS",
+    "insumo": "Cilantro",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "TUETANOS",
+    "insumo": "Limon (1 PZ)",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "TUETANOS",
+    "insumo": "Sal de Grano",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "TUETANOS",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "CHISTORRA",
+    "insumo": "Chistorra",
+    "cantidad": "3.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "CHISTORRA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "Panela",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "Mirron Mixto",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "Poro",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "Cebolla",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "Reduccion de Balsamico",
+    "cantidad": "1E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "Chimichurri",
+    "cantidad": "1E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PANELA ASADA AL CHIMICHURRI",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS HUMITA",
+    "insumo": "Chile Poblano",
+    "cantidad": "3E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS HUMITA",
+    "insumo": "Queso",
+    "cantidad": "5E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS HUMITA",
+    "insumo": "Disco para empanada",
+    "cantidad": "2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS HUMITA",
+    "insumo": "Cebolla",
+    "cantidad": "3E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS HUMITA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS CON CARNE Y QUESO",
+    "insumo": "Carne Molida",
+    "cantidad": "5E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS CON CARNE Y QUESO",
+    "insumo": "Queso",
+    "cantidad": "5E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS CON CARNE Y QUESO",
+    "insumo": "Disco para empanada",
+    "cantidad": "2",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS CON CARNE Y QUESO",
+    "insumo": "Cebolla",
+    "cantidad": "3E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EMPANADAS CON CARNE Y QUESO",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "QUESO FUNDIDO NATURAL",
+    "insumo": "Adobera",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "QUESO FUNDIDO NATURAL",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "QUESO FUNDIDO C/ CHISTORRA",
+    "insumo": "Adobera",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "QUESO FUNDIDO C/ CHISTORRA",
+    "insumo": "Chistorra",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "QUESO FUNDIDO C/ CHISTORRA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PAPAS A LA FRANCESA",
+    "insumo": "PAPAS A LA FRANCESA",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PAPAS A LA FRANCESA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "CHORIZO ARGENTINO",
+    "insumo": "Chorizo Argentino",
+    "cantidad": "4.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "CHORIZO ARGENTINO",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PROVOLETA",
+    "insumo": "Provoleta",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PROVOLETA",
+    "insumo": "Tomate Cherry",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PROVOLETA",
+    "insumo": "Paprika",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PROVOLETA",
+    "insumo": "Pimienta",
+    "cantidad": "2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PROVOLETA",
+    "insumo": "Oregano",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "PROVOLETA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Elote Amarillo",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Lyncot",
+    "cantidad": "6E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Mantequilla",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Mozarella",
+    "cantidad": "9E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Chile Poblano",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Tocino",
+    "cantidad": "25",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Ajo",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Sal",
+    "cantidad": "2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Pimienta",
+    "cantidad": "2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS",
+    "producto": "EZQUITES CREMOSOS",
+    "insumo": "Pan Baguette",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CON TRIPA",
+    "insumo": "Tuetanos",
+    "cantidad": "6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CON TRIPA",
+    "insumo": "Tripa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CON TRIPA",
+    "insumo": "Cilantro",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CON TRIPA",
+    "insumo": "Cebolla",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CON TRIPA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "ORDEN DE TRIPAS",
+    "insumo": "Tripas",
+    "cantidad": "6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "ORDEN DE TRIPAS",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "CHICHARRON DE RIB EYE",
+    "insumo": "Rib eye",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "CHICHARRON DE RIB EYE",
+    "insumo": "Guacamole",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "CHICHARRON DE RIB EYE",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "GUACAMOLE CON TRIPAS",
+    "insumo": "Tripas",
+    "cantidad": "2.6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "GUACAMOLE CON TRIPAS",
+    "insumo": "Guacamole",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "GUACAMOLE CON TRIPAS",
+    "insumo": "Rib Eye",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "GUACAMOLE CON TRIPAS",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CANON DE PICANHA",
+    "insumo": "Tuetanos",
+    "cantidad": "1E+3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CANON DE PICANHA",
+    "insumo": "Proteina",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CANON DE PICANHA",
+    "insumo": "Quezo mozarella",
+    "cantidad": "8E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TUETANOS CANON DE PICANHA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TRIPAS EN SALSA ROJA",
+    "insumo": "Tripas",
+    "cantidad": "5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TRIPAS EN SALSA ROJA",
+    "insumo": "Salsa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "TRIPAS EN SALSA ROJA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "GUACAMOLE CON TRIPAS Y CHICARRON",
+    "insumo": "Tripas",
+    "cantidad": "2.6E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENTRADAS ESPECIALES",
+    "producto": "GUACAMOLE CON TRIPAS Y CHICARRON",
+    "insumo": "Guacamole",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Espinaca",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Salmon",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Durazno en Almibar",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Manzana Verde",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Queso de cabra",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Poro",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "Reduccion de Balsamico",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE SALMON",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "Espinaca",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "Manzana Verde",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "Arandanos",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "Queso de cabra",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "Poro",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "Aderezo de Miel Mostaza",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA DE VERANO",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA CESAR",
+    "insumo": "Lechuga Orejona",
+    "cantidad": "8E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA CESAR",
+    "insumo": "Pollo",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA CESAR",
+    "insumo": "Crotones",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA CESAR",
+    "insumo": "Aderezo Cesar",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA CESAR",
+    "insumo": "Queso Parmezano",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "ENSALADA CESAR",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "FRIJOLES",
+    "insumo": "Frojoles",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "ENSALADAS",
+    "producto": "FRIJOLES",
+    "insumo": "Totopos",
+    "cantidad": "1",
+    "unidad": "pza"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Pan",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Carne",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Patata",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Tocino",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Queso Amarillo",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Queso Blanco",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Lechuga",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Jitomate Bola",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "PATATA BACON",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Pan",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Carne",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Lechuga",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Jitomate",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Tocino",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Queso amarillo",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Queso Blanco",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Crema Lyncot",
+    "cantidad": "5E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "4 QUESOS",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Pan",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Carne",
+    "cantidad": "3E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Lechuga",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Jitomate",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Panela",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Pina",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Queso Mozarella",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "BALBOA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Pan",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Carne",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Lechuga",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Jitomate",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Queso Blanco",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Aros de Cebolla",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "BBQ",
+    "cantidad": "2E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "HAMBURGUESA",
+    "producto": "TEXAS BURGER",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "Pan Baguette",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "Chimichurri",
+    "cantidad": "5",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "Guacamole",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "Proteina",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "Quezo mozarella",
+    "cantidad": "1E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "PEPITOS",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "CHORIPAN",
+    "insumo": "Pan Baguette",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "CHORIPAN",
+    "insumo": "Mozarella",
+    "cantidad": "1E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "CHORIPAN",
+    "insumo": "Chimichurri",
+    "cantidad": "2E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "CHORIPAN",
+    "insumo": "Chorizo Argentino",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PEPITOS",
+    "producto": "CHORIPAN",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Fettuccini",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Lyncot",
+    "cantidad": "1E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Mantequilla",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Parmesano",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Mozarella",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Ajo",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Pechuga de pollo",
+    "cantidad": "8E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "Pan baguette",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA ALFREDO",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA EMPANIZADA",
+    "insumo": "Sirloin",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA EMPANIZADA",
+    "insumo": "Pan Molido",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA EMPANIZADA",
+    "insumo": "Huevo",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA EMPANIZADA",
+    "insumo": "Harina",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA EMPANIZADA",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA EMPANIZADA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "FILETE MIGNON",
+    "insumo": "Filete de cana",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "FILETE MIGNON",
+    "insumo": "pure de papa",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "FILETE MIGNON",
+    "insumo": "Gravy",
+    "cantidad": "3E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "FILETE MIGNON",
+    "insumo": "Tocino",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "FILETE MIGNON",
+    "insumo": "Poro",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "FILETE MIGNON",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Sirloin",
+    "cantidad": "2.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Pan Molido",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Huevo",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Harina",
+    "cantidad": "3E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Pomodoro",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Quedo adobera",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Tocino",
+    "cantidad": "15",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "Papas a la francesa",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "MILANESA NAPOLITANA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Pasta Fettuccini",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Salsa Hunts",
+    "cantidad": "1E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Molida",
+    "cantidad": "1.5E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Parmesano",
+    "cantidad": "25",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Mantequilla",
+    "cantidad": "2E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Pan Baguette",
+    "cantidad": "1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "Perejil",
+    "cantidad": "2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "PASTA BOLONESA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Camarones",
+    "cantidad": "2E+2",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Agua mineral",
+    "cantidad": "8E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Harina",
+    "cantidad": "6E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Paprika",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Sal",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Pimienta",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Ajonjoli negro",
+    "cantidad": "3",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Sriracha",
+    "cantidad": "6E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Mayonesa",
+    "cantidad": "7E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Chipotle",
+    "cantidad": "2E+1",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "PLATILLOS",
+    "producto": "CAMARONES ROCA",
+    "insumo": "Vinagre",
+    "cantidad": "5",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "NARANJA",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "TORONJA",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "TEQUILA",
+    "cantidad": "1.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "SQUIRT",
+    "cantidad": "0.2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "SAL",
+    "cantidad": "5",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CANTARITO",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "GINEBRA",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "RON BACARDI",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "LICOR DE CASIS",
+    "cantidad": "1.2",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "JARABE",
+    "cantidad": "1.2",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "FRUTOS ROJOS",
+    "cantidad": "5E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "AGUA QUINA",
+    "cantidad": "2.2E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DEL CARIBE",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DE MARACUYA",
+    "insumo": "GINEBRA",
+    "cantidad": "1.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DE MARACUYA",
+    "insumo": "JARABE",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DE MARACUYA",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DE MARACUYA",
+    "insumo": "MARACUYA",
+    "cantidad": "3",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GIN DE MARACUYA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GUAYABA MEZCAL",
+    "insumo": "MEZCAL",
+    "cantidad": "1.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GUAYABA MEZCAL",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GUAYABA MEZCAL",
+    "insumo": "GUAYABA",
+    "cantidad": "3",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GUAYABA MEZCAL",
+    "insumo": "JARABE",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "GUAYABA MEZCAL",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "JAMAICA MEZCAL",
+    "insumo": "MEZCAL",
+    "cantidad": "1.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "JAMAICA MEZCAL",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "JAMAICA MEZCAL",
+    "insumo": "JAMAICA",
+    "cantidad": "3",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "JAMAICA MEZCAL",
+    "insumo": "JARABE",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "JAMAICA MEZCAL",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CLERICOT",
+    "insumo": "LIMON",
+    "cantidad": "0.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CLERICOT",
+    "insumo": "JARABE",
+    "cantidad": "0.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CLERICOT",
+    "insumo": "REFRESCO DE MANZANA",
+    "cantidad": "2.5E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CLERICOT",
+    "insumo": "VINO TINTO",
+    "cantidad": "2E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CLERICOT",
+    "insumo": "MANZANA",
+    "cantidad": "4E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "CLERICOT",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA",
+    "insumo": "JARABE",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA",
+    "insumo": "AGUA MINERAL",
+    "cantidad": "2E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA",
+    "insumo": "VINO TINTO",
+    "cantidad": "2E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA BALBOA ROSADA",
+    "insumo": "VINO ROSA",
+    "cantidad": "4",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA BALBOA ROSADA",
+    "insumo": "AGUA QUINA",
+    "cantidad": "4",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA BALBOA ROSADA",
+    "insumo": "SPRITE",
+    "cantidad": "4",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA BALBOA ROSADA",
+    "insumo": "JARABE",
+    "cantidad": "4",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA BALBOA ROSADA",
+    "insumo": "FRUTOS ROJOS",
+    "cantidad": "4",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "SANGRIA BALBOA ROSADA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MOJITO",
+    "insumo": "AZUCAR",
+    "cantidad": "3",
+    "unidad": "cda"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MOJITO",
+    "insumo": "RON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MOJITO",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MOJITO",
+    "insumo": "HIERBABUENA",
+    "cantidad": "1E+1",
+    "unidad": "gr"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MOJITO",
+    "insumo": "AGUA MINERAL",
+    "cantidad": "2E+2",
+    "unidad": "ml"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MOJITO",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MARGARITA",
+    "insumo": "LIMON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MARGARITA",
+    "insumo": "CONTROY",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MARGARITA",
+    "insumo": "JARABE",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MARGARITA",
+    "insumo": "TEQUILA",
+    "cantidad": "1.5",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MARGARITA",
+    "insumo": "HIELO",
+    "cantidad": "1",
+    "unidad": "cda"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "MARGARITA",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "PINA COLADA",
+    "insumo": "KALAHUA",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "PINA COLADA",
+    "insumo": "JARABE",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "PINA COLADA",
+    "insumo": "JUGO DE PINA",
+    "cantidad": "3",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "PINA COLADA",
+    "insumo": "RON",
+    "cantidad": "1",
+    "unidad": "oz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "PINA COLADA",
+    "insumo": "HIELO",
+    "cantidad": "5",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "BEBIDAS",
+    "producto": "PINA COLADA",
+    "insumo": "CEREZA",
+    "cantidad": "1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "QUESO FUNDIDO CON CHORIZO",
+    "cantidad": "1",
+    "unidad": "53.5"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "GUACAMOLE",
+    "cantidad": "0.4",
+    "unidad": "58.314999999999998"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "EMPANADAS",
+    "cantidad": "2",
+    "unidad": "20.288888888888888"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "RIB EYE",
+    "cantidad": "4E+2",
+    "unidad": "0.34499999999999997"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "NEW YORK",
+    "cantidad": "4E+2",
+    "unidad": "0.28999999999999998"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "ARRACHERA",
+    "cantidad": "4E+2",
+    "unidad": "0.27800000000000002"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "TOP SIRLOIN",
+    "cantidad": "4E+2",
+    "unidad": "0.23899999999999999"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "CHORIZO",
+    "cantidad": "4E+2",
+    "unidad": "8.7999999999999995e-2"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "GUARNICIONES",
+    "cantidad": "3",
+    "unidad": "20.410250000000001"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "JARRAS DE BEBIDA",
+    "cantidad": "2",
+    "unidad": "120"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 1",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "QUESO FUNDIDO",
+    "cantidad": "2.5E+2",
+    "unidad": "0.14499999999999999"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "TUETANOS AL GRILL",
+    "cantidad": "1",
+    "unidad": "76.974999999999994"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "GUACAMOLE CON TRIPAS",
+    "cantidad": "1",
+    "unidad": "146.24615"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "EMPANADAS",
+    "cantidad": "4",
+    "unidad": "15.138888888888888"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "RIB EYE",
+    "cantidad": "5E+2",
+    "unidad": "0.34499999999999997"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "NEW YORK",
+    "cantidad": "5E+2",
+    "unidad": "0.28999999999999998"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "ARRACHERA",
+    "cantidad": "5E+2",
+    "unidad": "0.27800000000000002"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "TOP SIRLOIN",
+    "cantidad": "5E+2",
+    "unidad": "0.23899999999999999"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "CHORIZO",
+    "cantidad": "5E+2",
+    "unidad": "8.7999999999999995e-2"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "GUARNICIONES",
+    "cantidad": "4",
+    "unidad": "20.410250000000001"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 2",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "PANELA ASADA AL CHIMICHURRI",
+    "cantidad": "1",
+    "unidad": "40.25"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "TUETANOS AL GRILL",
+    "cantidad": "2",
+    "unidad": "76.974999999999994"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "GUACAMOLE CON TRIPAS",
+    "cantidad": "1",
+    "unidad": "146.24615"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "EMPANADAS",
+    "cantidad": "3",
+    "unidad": "15.138888888888888"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "RIB EYE",
+    "cantidad": "5E+2",
+    "unidad": "0.34499999999999997"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "NEW YORK",
+    "cantidad": "8E+2",
+    "unidad": "0.28999999999999998"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "ARRACHERA",
+    "cantidad": "5E+2",
+    "unidad": "0.27800000000000002"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "TOP SIRLOIN",
+    "cantidad": "8E+2",
+    "unidad": "0.23899999999999999"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "CHORIZO",
+    "cantidad": "6E+2",
+    "unidad": "8.7999999999999995e-2"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "VACIO",
+    "cantidad": "3E+2",
+    "unidad": "0.33800000000000002"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "CHISTORRA",
+    "cantidad": "1",
+    "unidad": "40.25"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "GUARNICIONES",
+    "cantidad": "4",
+    "unidad": "20.410250000000001"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "JARRAS DE BEBIDA",
+    "cantidad": "3",
+    "unidad": "120"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "COCTEL, CERVEZA O REFRESCO",
+    "cantidad": "3",
+    "unidad": "14"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "POSTRE",
+    "cantidad": "12",
+    "unidad": "25"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 3",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "PANELA ASADA AL CHIMICHURRI",
+    "cantidad": "1",
+    "unidad": "40.25"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "TUETANOS AL GRILL",
+    "cantidad": "2",
+    "unidad": "76.974999999999994"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "GUACAMOLE CON TRIPAS",
+    "cantidad": "1",
+    "unidad": "146.24615"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "EMPANADAS",
+    "cantidad": "5",
+    "unidad": "15.138888888888888"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "GUACAMOLE",
+    "cantidad": "1",
+    "unidad": "58.314999999999998"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "RIB EYE",
+    "cantidad": "8E+2",
+    "unidad": "0.34499999999999997"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "NEW YORK",
+    "cantidad": "8E+2",
+    "unidad": "0.28999999999999998"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "ARRACHERA",
+    "cantidad": "8E+2",
+    "unidad": "0.27800000000000002"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "TOP SIRLOIN",
+    "cantidad": "8E+2",
+    "unidad": "0.23899999999999999"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "CHORIZO",
+    "cantidad": "8E+2",
+    "unidad": "8.7999999999999995e-2"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "PICHANA",
+    "cantidad": "6E+2",
+    "unidad": "0.36899999999999999"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "GUARNICIONES",
+    "cantidad": "6",
+    "unidad": "20.410250000000001"
+  },
+  {
+    "categoria": "PAQUETES",
+    "producto": "PAQUETE 4",
+    "insumo": "JARRAS DE BEBIDA",
+    "cantidad": "4",
+    "unidad": "120"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 1",
+    "insumo": "PICANA HORNEADA",
+    "cantidad": "1E+3",
+    "unidad": "0.34499999999999997"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 1",
+    "insumo": "ELOTE AMARILLO",
+    "cantidad": "3",
+    "unidad": "10.981950000000001"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 1",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 2",
+    "insumo": "LASAGNA A LA BOLOGNESA",
+    "cantidad": "1",
+    "unidad": "204"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 2",
+    "insumo": "ENSALADA DE NUEZ",
+    "cantidad": "1E+3",
+    "unidad": "6.1253999999999996e-2"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 2",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "LOMO DE CERDO",
+    "cantidad": "1E+3",
+    "unidad": "0.11"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "PURE DE PAPA",
+    "cantidad": "1",
+    "unidad": "16.744941964285715"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "RELLENO",
+    "cantidad": "2.5E+2",
+    "unidad": "0.10685"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "PAPRIKA",
+    "cantidad": "4E+1",
+    "unidad": "2.5999999999999999e-2"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "SAL",
+    "cantidad": "4E+1",
+    "unidad": "1.7999999999999999e-2"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "SAZONADOR",
+    "cantidad": "5E+1",
+    "unidad": "0.12"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "SALSA",
+    "cantidad": "1",
+    "unidad": "20"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 3",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 4",
+    "insumo": "VACIO A LAS BRASAS",
+    "cantidad": "1E+3",
+    "unidad": "0.317"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 4",
+    "insumo": "VEGETALES A LA MANTEQUILLA",
+    "cantidad": "6",
+    "unidad": "8.0587499999999999"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 4",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 5",
+    "insumo": "CHAMORRO",
+    "cantidad": "1.2E+3",
+    "unidad": "0.08"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 5",
+    "insumo": "FRIJOLES",
+    "cantidad": "1E+3",
+    "unidad": "7.0000000000000007e-2"
+  },
+  {
+    "categoria": "PAQ NAVIDAD",
+    "producto": "PAQUETE 5",
+    "insumo": "ADOBO",
+    "cantidad": "1",
+    "unidad": "4.6733333333333329"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "ARRACHERA",
+    "cantidad": "18",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "CHORIZO",
+    "cantidad": "15",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "ELOTE",
+    "cantidad": "6E+1",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "VEGETALES",
+    "cantidad": "15",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "PANELA",
+    "cantidad": "15",
+    "unidad": "pz"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "SALSA MARTAJADA",
+    "cantidad": "2",
+    "unidad": "lts"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "SALSA CHILENA",
+    "cantidad": "2",
+    "unidad": "lts"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "TORTILLAS",
+    "cantidad": "2E+1",
+    "unidad": "kg"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 60 PERSONAS",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 2",
+    "insumo": "LASAGNA A LA BOLOGNESA",
+    "cantidad": "1",
+    "unidad": "204"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 2",
+    "insumo": "ENSALADA DE NUEZ",
+    "cantidad": "1E+3",
+    "unidad": "6.1253999999999996e-2"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 2",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "LOMO DE CERDO",
+    "cantidad": "1E+3",
+    "unidad": "0.11"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "PURE DE PAPA",
+    "cantidad": "1",
+    "unidad": "16.744941964285715"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "RELLENO",
+    "cantidad": "2.5E+2",
+    "unidad": "0.10685"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "PAPRIKA",
+    "cantidad": "4E+1",
+    "unidad": "2.5999999999999999e-2"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "SAL",
+    "cantidad": "4E+1",
+    "unidad": "1.7999999999999999e-2"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "SAZONADOR",
+    "cantidad": "5E+1",
+    "unidad": "0.12"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "SALSA",
+    "cantidad": "1",
+    "unidad": "20"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 3",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 4",
+    "insumo": "VACIO A LAS BRASAS",
+    "cantidad": "1E+3",
+    "unidad": "0.317"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 4",
+    "insumo": "VEGETALES A LA MANTEQUILLA",
+    "cantidad": "6",
+    "unidad": "8.0587499999999999"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 4",
+    "insumo": "1",
+    "cantidad": "4",
+    "unidad": "peso produccion (kg):"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 5",
+    "insumo": "CHAMORRO",
+    "cantidad": "1.2E+3",
+    "unidad": "0.08"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 5",
+    "insumo": "FRIJOLES",
+    "cantidad": "1E+3",
+    "unidad": "7.0000000000000007e-2"
+  },
+  {
+    "categoria": "COSTEOS",
+    "producto": "PAQUETE 5",
+    "insumo": "ADOBO",
+    "cantidad": "1",
+    "unidad": "4.6733333333333329"
+  }
+]

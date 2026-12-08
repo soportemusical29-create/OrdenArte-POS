@@ -52,3 +52,17 @@ class MovimientoInventario(Base):
     creado_en = Column(DateTime, server_default=func.now())
 
     almacen = relationship("Almacen", back_populates="movimientos")
+
+
+class RecetaIngrediente(Base):
+    __tablename__ = "recetas_ingredientes"
+
+    id = Column(Integer, primary_key=True, index=True)
+    producto_id = Column(Integer, ForeignKey("productos.id"), nullable=False)
+    insumo_id = Column(Integer, ForeignKey("insumos.id"), nullable=False)
+    cantidad = Column(Numeric(12, 4), nullable=False)
+    unidad = Column(String(20), nullable=True)
+    activo = Column(Boolean, default=True)
+
+    producto = relationship("Producto")
+    insumo = relationship("Insumo")

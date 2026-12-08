@@ -64,4 +64,14 @@ class MovimientoOut(BaseModel):
     creado_en: datetime
 
 
+class RecetaOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    producto_id: int
+    insumo_id: int
+    cantidad: Decimal
+    unidad: Optional[str] = None
+    activo: bool = True
+
+
 InsumoOut.model_rebuild()

@@ -4,6 +4,7 @@ import { useAuth } from '../auth.jsx'
 
 const ROLES = [
   { valor: 'admin', etiqueta: 'Administrador', ico: '🛡️' },
+  { valor: 'contadora', etiqueta: 'Contadora', ico: '📊' },
   { valor: 'cajero', etiqueta: 'Cajero', ico: '💳' },
   { valor: 'mesero', etiqueta: 'Mesero', ico: '🍽️' },
   { valor: 'cocina', etiqueta: 'Cocina', ico: '👨‍🍳' },

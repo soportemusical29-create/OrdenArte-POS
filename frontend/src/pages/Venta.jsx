@@ -3,8 +3,11 @@ import { api } from '../api.js'
 import { datosRecibo, htmlRecibo, imprimirRecibo } from '../components/Recibo.jsx'
 import { imprimirComanda } from '../components/ComandaRecibo.jsx'
 import SelectorProductos from '../components/SelectorProductos.jsx'
+import { useAuth } from '../auth.jsx'
 
 export default function Venta() {
+  const { sesion, esAdmin } = useAuth()
+  const puedeCancelar = esAdmin || sesion?.rol === 'contadora'
   const [ordenes, setOrdenes] = useState([])
   const [productos, setProductos] = useState([])
   const [formas, setFormas] = useState([])
@@ -318,7 +321,7 @@ export default function Venta() {
                         <strong style={{ flex: 1 }}>${Number(c.total) || 0}</strong>
                         <button className="secondary" title="Reimprimir con el mismo folio" style={{ padding: '0.2rem 0.5rem' }} onClick={() => reimprimirCerrada(c)}>🧾 Reimprimir</button>
                         <button className="secondary" title="Reabrir y editar" style={{ padding: '0.2rem 0.5rem' }} onClick={() => editarCerrada(c.id, c.folio)}>✏️ Editar</button>
-                        <button className="danger" title="Cancelar cuenta" style={{ padding: '0.2rem 0.5rem' }} onClick={() => cancelarCerrada(c)}>🗑 Cancelar</button>
+                        {puedeCancelar && <button className="danger" title="Cancelar cuenta" style={{ padding: '0.2rem 0.5rem' }} onClick={() => cancelarCerrada(c)}>🗑 Cancelar</button>}
                       </div>
                     </li>
                   ))}
@@ -355,7 +358,7 @@ export default function Venta() {
               <div className="card">
                 <div className="panel-head">
                   <h3 style={{ margin: 0 }}>🧾 Productos de la cuenta #{ordenActiva.folio}</h3>
-                  <button className="danger" onClick={cancelarCuenta}>🗑 Cancelar cuenta</button>
+                  {puedeCancelar && <button className="danger" onClick={cancelarCuenta}>🗑 Cancelar cuenta</button>}
                 </div>
                 <div className="mini" style={{ marginTop: '0.3rem' }}>
                   Mesa: <strong>{ordenActiva.mesa_nombre || 'Mostrador'}</strong> · <span className="tag rojo">Abierta</span>

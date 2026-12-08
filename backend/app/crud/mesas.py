@@ -9,6 +9,7 @@ from app.models.admin import Turno
 from app.models.catalogo import Categoria, FormaPago, Producto
 from app.models.comandas import Comanda, ComandaDetalle
 from app.crud.comandas import _siguiente_folio_comanda
+from app.crud import inventario as inventario_crud
 from app.schemas.mesas import (
     AjustarOrden, OrdenCerrar, OrdenCreate, MesaCreate, MesaUpdate,
     PagoItem, ZonaCreate, ZonaUpdate,
@@ -412,6 +413,13 @@ def cancelar_orden(db: Session, orden_id: int, motivo: str) -> Orden:
     if orden.estado == "cerrado":
         for p in list(orden.pagos or []):
             db.delete(p)
+    for detalle in orden.detalle:
+        if detalle.inventario_descontado and not detalle.inventario_reintegrado:
+            inventario_crud.reintegrar_receta(
+                db, detalle.producto_id, detalle.cantidad,
+                f"Cancelación cuenta #{orden.folio}",
+            )
+            detalle.inventario_reintegrado = True
     orden.estado = "cancelada"
     orden.motivo_cancelacion = motivo[:500]
     orden.cerrado_en = func.now()
@@ -520,7 +528,12 @@ def enviar_comanda(db: Session, orden_id: int) -> list[Comanda]:
                 producto_id=det.producto_id,
                 cantidad=det.cantidad,
             ))
+            inventario_crud.descontar_receta(
+                db, det.producto_id, det.cantidad,
+                f"Comanda {folio} / cuenta #{orden.folio}",
+            )
             det.enviado_comanda = True
+            det.inventario_descontado = True
         creadas.append(comanda)
 
     db.commit()

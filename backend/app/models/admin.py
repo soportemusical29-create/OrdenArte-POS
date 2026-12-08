@@ -11,7 +11,7 @@ class Usuario(Base):
     usuario = Column(String(50), unique=True, index=True, nullable=False)
     nombre = Column(String(150), nullable=False)
     password_hash = Column(String(255), nullable=False)
-    rol = Column(String(30), default="mesero")  # admin | cajero | mesero | cocina
+    rol = Column(String(30), default="mesero")  # admin | contadora | cajero | mesero | cocina
     activo = Column(Boolean, default=True)
 
     ordenes = relationship("Orden", back_populates="usuario")

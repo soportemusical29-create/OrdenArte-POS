@@ -65,6 +65,8 @@ class OrdenDetalle(Base):
     precio = Column(Numeric(10, 2), default=0)
     importe = Column(Numeric(10, 2), default=0)
     enviado_comanda = Column(Boolean, default=False)
+    inventario_descontado = Column(Boolean, default=False)
+    inventario_reintegrado = Column(Boolean, default=False)
     creado_en = Column(DateTime, server_default=func.now())
 
     orden = relationship("Orden", back_populates="detalle")
